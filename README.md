@@ -12,7 +12,8 @@ this is my second git reposiratory
 
   <table>
   <tr>
-       <th>PRODUCTIVITY</th>                    <th>PERSONAL FINANCE</th>            <th>COMMUNICATION</th>     <th>BUSSSINESS</th>    <th>HUMAN BEHAVIOUR</th>     <th>SELF HELP</th>       <th>DISCIPLINE</th>
+       <th>PRODUCTIVITY</th>                    <th>PERSONAL FINANCE</th>            <th>COMMUNICATION</th>     <th>BUSSSINESS</th>    <th>HUMAN BEHAVIOUR</th>    
+              <th>SELF HELP</th>       <th>DISCIPLINE</th>
     
   </tr>
   <tr>
