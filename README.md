@@ -13,7 +13,7 @@ this is my second git reposiratory
   <table>
   <tr>
        <th>PRODUCTIVITY</th>                    <th>PERSONAL FINANCE</th>            <th>COMMUNICATION</th>     <th>BUSSSINESS</th>    <th>HUMAN BEHAVIOUR</th>    
-              <th>SELF HELP</th>       <th>DISCIPLINE</th>
+              
     
   </tr>
   <tr>
@@ -53,18 +53,7 @@ this is my second git reposiratory
     <br> <img src="https://tse1.mm.bing.net/th/id/OIP.SaVdegk6ZtjC1_A-WEZl9QHaLU?pid=Api&h=220&P=0"HEIGHT="200"
 </th>
 
-<th>
-    <img src="https://pbs.twimg.com/media/FNpsWN2VEAATAu-.jpg"height="200"
-<th>
-        <br> <img src="https://tse2.mm.bing.net/th/id/OIP.PNXokWzHoq3zCbOsKG3JOgHaKe?pid=Api&h=220&P=0"height="200"
 
-</th>
-<th>
-<img src="https://tse2.mm.bing.net/th/id/OIP.IKV555lQn11FW2kMzbybJQHaHa?pid=Api&h=220&P=0"height="200"
-
-<th>
-    <br> <img src="http://prodimage.images-bn.com/pimages/9781606711361_p0_v1_s1200x630.jpg"height="200"
-</th>
   </tr>
 </table>
 
